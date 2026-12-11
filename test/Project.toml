@@ -8,7 +8,7 @@ Logging = "56ddb016-857b-54e1-b83d-db4d58db5568"
 Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
 
 [sources]
-JuChrom = {rev = "9e38ea5429450492c2495957074c4adfaa4529d6", url = "https://github.com/oniehuis/JuChrom.jl"}
+JuChrom = {rev = "0756408696c678ac0a3e4720c5b4083fda689b1e", url = "https://github.com/oniehuis/JuChrom.jl"}
 JuChromExplorer = {path = ".."}
 
 [compat]
