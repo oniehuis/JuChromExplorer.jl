@@ -10,7 +10,7 @@ JuChrom = "202feb93-6b30-4454-a2e9-99db6534a6fb"
 NativeFileDialog = "e1fe445b-aa65-4df4-81c1-2041507f0fd4"
 
 [sources]
-JuChrom = {rev = "9e38ea5429450492c2495957074c4adfaa4529d6", url = "https://github.com/oniehuis/JuChrom.jl"}
+JuChrom = {rev = "0756408696c678ac0a3e4720c5b4083fda689b1e", url = "https://github.com/oniehuis/JuChrom.jl"}
 
 [compat]
 GLMakie = "0.13.15"
