@@ -4,7 +4,7 @@ JuChrom = "202feb93-6b30-4454-a2e9-99db6534a6fb"
 JuChromExplorer = "0f21023a-da05-425f-b34e-2272dc96a0ef"
 
 [sources]
-JuChrom = {rev = "9444aaf61baf5297eadac52a9f4fbbc695a32ef7", url = "https://github.com/oniehuis/JuChrom.jl"}
+JuChrom = {rev = "84190577ab99a3df5237880f6e993e2fafae866c", url = "https://github.com/oniehuis/JuChrom.jl"}
 JuChromExplorer = {path = ".."}
 
 [compat]

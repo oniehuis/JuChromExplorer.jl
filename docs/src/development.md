@@ -78,7 +78,7 @@ manual pages. Local builds do not deploy the site; deployment runs in GitHub Act
 ## Keeping JuChrom and JuChromExplorer compatible
 
 Normal explorer CI and documentation use the JuChrom commit in `[sources]`.
-The current tested revision is `9444aaf61baf5297eadac52a9f4fbbc695a32ef7`.
+The current tested revision is `84190577ab99a3df5237880f6e993e2fafae866c`.
 CI checks that the root, test, and documentation projects all specify the same
 full commit SHA and repository URL.
 

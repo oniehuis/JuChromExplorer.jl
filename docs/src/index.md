@@ -16,7 +16,7 @@ from GitHub in your Julia environment:
 
 ```julia
 using Pkg
-Pkg.add(url="https://github.com/oniehuis/JuChrom.jl", rev="9444aaf61baf5297eadac52a9f4fbbc695a32ef7")
+Pkg.add(url="https://github.com/oniehuis/JuChrom.jl", rev="84190577ab99a3df5237880f6e993e2fafae866c")
 Pkg.add(url="https://github.com/oniehuis/JuChromExplorer.jl", rev="main")
 ```
 
